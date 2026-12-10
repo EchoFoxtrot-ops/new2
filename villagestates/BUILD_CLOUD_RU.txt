@@ -1,0 +1,12 @@
+СБОРКА VILLAGE STATES БЕЗ УСТАНОВКИ JAVA НА ПК
+
+1. Распакуйте архив.
+2. Создайте на GitHub новый репозиторий (например, VillageStates).
+3. Загрузите содержимое папки villagestates в корень репозитория. В корне должны быть build.gradle, gradlew, gradle.properties, settings.gradle, src и .github.
+4. Откройте вкладку Actions. Если GitHub попросит разрешить Actions, подтвердите.
+5. Выберите workflow "Build Village States" и нажмите Run workflow.
+6. После завершения откройте запуск workflow и скачайте артефакт VillageStates-1.21.1-NeoForge внизу страницы.
+7. Внутри скачанного архива будет готовый .jar. Поместите его в папку mods вместе с NeoForge для Minecraft 1.21.1.
+
+Компиляция выполняется на сервере GitHub с Java 21. Устанавливать Java или Gradle на свой компьютер не нужно.
+Если сборка завершится ошибкой, откройте шаг Build mod и сохраните текст ошибки.
